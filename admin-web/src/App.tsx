@@ -8,6 +8,7 @@ import { PlaceholderSection } from "@/components/placeholder-section"
 import { ProductsSection } from "@/components/products-section"
 import { SalesSection } from "@/components/sales-section"
 import { SiteHeader } from "@/components/site-header"
+import { UsersSection } from "@/components/users-section"
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
 import { getSectionFromHash, type Section } from "@/lib/sections"
 
@@ -35,12 +36,7 @@ export function App() {
           {activeSection === "sales" && <SalesSection />}
           {activeSection === "inventory" && <InventorySection />}
           {activeSection === "products" && <ProductsSection />}
-          {activeSection === "users" && (
-            <PlaceholderSection
-              title="Users"
-              description="Manage customers and store administrators."
-            />
-          )}
+          {activeSection === "users" && <UsersSection />}
           {activeSection === "reports" && (
             <PlaceholderSection
               title="Reports"
