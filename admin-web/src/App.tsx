@@ -1,6 +1,7 @@
 import * as React from "react"
 
 import { AppSidebar } from "@/components/app-sidebar"
+import { InventorySection } from "@/components/inventory-section"
 import { OrdersSection } from "@/components/orders-section"
 import { OverviewSection } from "@/components/overview-section"
 import { PlaceholderSection } from "@/components/placeholder-section"
@@ -31,12 +32,7 @@ export function App() {
           {activeSection === "overview" && <OverviewSection />}
           {activeSection === "orders" && <OrdersSection />}
           {activeSection === "sales" && <SalesSection />}
-          {activeSection === "inventory" && (
-            <PlaceholderSection
-              title="Inventory"
-              description="Monitor stock levels and low-stock alerts."
-            />
-          )}
+          {activeSection === "inventory" && <InventorySection />}
           {activeSection === "products" && (
             <PlaceholderSection
               title="Products"
