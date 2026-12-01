@@ -5,6 +5,7 @@ import { InventorySection } from "@/components/inventory-section"
 import { OrdersSection } from "@/components/orders-section"
 import { OverviewSection } from "@/components/overview-section"
 import { PlaceholderSection } from "@/components/placeholder-section"
+import { ProductsSection } from "@/components/products-section"
 import { SalesSection } from "@/components/sales-section"
 import { SiteHeader } from "@/components/site-header"
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
@@ -33,12 +34,7 @@ export function App() {
           {activeSection === "orders" && <OrdersSection />}
           {activeSection === "sales" && <SalesSection />}
           {activeSection === "inventory" && <InventorySection />}
-          {activeSection === "products" && (
-            <PlaceholderSection
-              title="Products"
-              description="Browse and maintain the GoShop catalog."
-            />
-          )}
+          {activeSection === "products" && <ProductsSection />}
           {activeSection === "users" && (
             <PlaceholderSection
               title="Users"
