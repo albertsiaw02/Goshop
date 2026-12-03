@@ -6,6 +6,7 @@ import { OrdersSection } from "@/components/orders-section"
 import { OverviewSection } from "@/components/overview-section"
 import { PlaceholderSection } from "@/components/placeholder-section"
 import { ProductsSection } from "@/components/products-section"
+import { ReportsSection } from "@/components/reports-section"
 import { SalesSection } from "@/components/sales-section"
 import { SiteHeader } from "@/components/site-header"
 import { UsersSection } from "@/components/users-section"
@@ -37,12 +38,7 @@ export function App() {
           {activeSection === "inventory" && <InventorySection />}
           {activeSection === "products" && <ProductsSection />}
           {activeSection === "users" && <UsersSection />}
-          {activeSection === "reports" && (
-            <PlaceholderSection
-              title="Reports"
-              description="Review sales, order, and inventory reports."
-            />
-          )}
+          {activeSection === "reports" && <ReportsSection />}
           {activeSection === "settings" && (
             <PlaceholderSection
               title="Settings"
