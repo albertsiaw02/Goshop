@@ -25,13 +25,9 @@ import {
   StoreIcon,
   UsersIcon,
 } from "lucide-react"
+import type { AdminProfile } from "@/components/profile-settings-section"
 
 const data = {
-  user: {
-    name: "Store Admin",
-    email: "admin@goshop.local",
-    avatar: "",
-  },
   navMain: [
     {
       title: "Overview",
@@ -87,8 +83,12 @@ const data = {
 
 export function AppSidebar({
   activeSection,
+  profile,
   ...props
-}: React.ComponentProps<typeof Sidebar> & { activeSection?: Section }) {
+}: React.ComponentProps<typeof Sidebar> & {
+  activeSection?: Section
+  profile: AdminProfile
+}) {
   return (
     <Sidebar collapsible="offcanvas" {...props}>
       <SidebarHeader>
@@ -114,7 +114,13 @@ export function AppSidebar({
         <NavSecondary items={data.navSecondary} className="mt-auto" />
       </SidebarContent>
       <SidebarFooter>
-        <NavUser user={data.user} />
+        <NavUser
+          user={{
+            name: profile.fullName,
+            email: profile.email,
+            avatar: "",
+          }}
+        />
       </SidebarFooter>
     </Sidebar>
   )
