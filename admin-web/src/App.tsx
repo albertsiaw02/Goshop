@@ -2,6 +2,7 @@ import * as React from "react"
 
 import { AppSidebar } from "@/components/app-sidebar"
 import { InventorySection } from "@/components/inventory-section"
+import { HelpSection } from "@/components/help-section"
 import { NotificationSettingsSection } from "@/components/notification-settings-section"
 import { OrdersSection } from "@/components/orders-section"
 import { OverviewSection } from "@/components/overview-section"
@@ -109,6 +110,7 @@ export function App() {
             />
           )}
           {activeSection === "notifications" && <NotificationSettingsSection />}
+          {activeSection === "help" && <HelpSection />}
         </main>
       </SidebarInset>
     </SidebarProvider>
