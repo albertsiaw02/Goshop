@@ -24,6 +24,7 @@ import {
   ShoppingCartIcon,
   StoreIcon,
   UsersIcon,
+  BellRingIcon,
 } from "lucide-react"
 import type { AdminProfile } from "@/components/profile-settings-section"
 
@@ -74,6 +75,11 @@ const data = {
       icon: <Settings2Icon />,
     },
     {
+      title: "Notifications",
+      url: "#notifications",
+      icon: <BellRingIcon />,
+    },
+    {
       title: "Help",
       url: "mailto:support@goshop.local",
       icon: <CircleHelpIcon />,
@@ -111,7 +117,11 @@ export function AppSidebar({
           label="Manage"
           active={activeSection}
         />
-        <NavSecondary items={data.navSecondary} className="mt-auto" />
+        <NavSecondary
+          items={data.navSecondary}
+          active={activeSection}
+          className="mt-auto"
+        />
       </SidebarContent>
       <SidebarFooter>
         <NavUser

@@ -7,6 +7,7 @@ export const sections = [
   "users",
   "reports",
   "settings",
+  "notifications",
 ] as const
 
 export type Section = (typeof sections)[number]

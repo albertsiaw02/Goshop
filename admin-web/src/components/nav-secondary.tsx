@@ -9,9 +9,11 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
+import type { Section } from "@/lib/sections"
 
 export function NavSecondary({
   items,
+  active,
   ...props
 }: {
   items: {
@@ -19,6 +21,7 @@ export function NavSecondary({
     url: string
     icon: React.ReactNode
   }[]
+  active?: Section
 } & React.ComponentPropsWithoutRef<typeof SidebarGroup>) {
   return (
     <SidebarGroup {...props}>
@@ -26,7 +29,10 @@ export function NavSecondary({
         <SidebarMenu>
           {items.map((item) => (
             <SidebarMenuItem key={item.title}>
-              <SidebarMenuButton render={<a href={item.url} />}>
+              <SidebarMenuButton
+                isActive={item.url === `#${active}`}
+                render={<a href={item.url} />}
+              >
                 {item.icon}
                 <span>{item.title}</span>
               </SidebarMenuButton>
