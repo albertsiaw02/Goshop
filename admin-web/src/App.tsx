@@ -2,6 +2,7 @@ import * as React from "react"
 
 import { AppSidebar } from "@/components/app-sidebar"
 import { InventorySection } from "@/components/inventory-section"
+import { NotificationSettingsSection } from "@/components/notification-settings-section"
 import { OrdersSection } from "@/components/orders-section"
 import { OverviewSection } from "@/components/overview-section"
 import { ProductsSection } from "@/components/products-section"
@@ -107,6 +108,7 @@ export function App() {
               onSave={saveProfile}
             />
           )}
+          {activeSection === "notifications" && <NotificationSettingsSection />}
         </main>
       </SidebarInset>
     </SidebarProvider>
