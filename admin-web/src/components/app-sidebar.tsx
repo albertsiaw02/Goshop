@@ -81,7 +81,7 @@ const data = {
     },
     {
       title: "Help",
-      url: "mailto:support@goshop.local",
+      url: "#help",
       icon: <CircleHelpIcon />,
     },
   ],
